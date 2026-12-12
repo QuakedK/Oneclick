@@ -6,6 +6,21 @@ Oneclick the all-in-one automatic **extreme** debloat and optimization tool, des
 
 Downloads Technically inaccurate as I deleted and reuploaded V7.0 losing around 25-30K+. More info here [Oneclick Download Count](https://github.com/QuakedK/Oneclick/issues/16)
 
+# Read now! (Very Important)
+Due to recent **Cumulative Windows Updates**, running Oneclick on 24H2–26H1 is no longer recommended. These updates may introduce changes that conflict with Oneclick, potentially causing various unintended bugs and issues that would not have otherwise been present before their release.
+
+The easiest way to avoid these issues is to download an older Windows build, such as 22H2–23H2, or an earlier 24H2–26H1 build that does not include the affected cumulative updates.
+
+However, simply downloading an older Windows version without performing an **offline installation** can result in Windows automatically updating to a newer build or installing cumulative updates that may interfere with Oneclick. Therefore, performing an offline installation is recommended to prevent these updates from being applied during the installation process.
+
+learn more by simply following the links below ↓
+
+🔗- [Offline Install/Local Account Method](https://github.com/QuakedK/Scripting-Station/blob/main/System%20Docs/Offline%20Windows%20Install.md#offline-windows-install) 
+
+🔗- [Recommended Windows Versions for Oneclick](https://github.com/QuakedK/Scripting-Station/blob/main/System%20Docs/Offline%20Windows%20Install.md#recommended-windows-versions) 
+
+🔗- [Reasons to use older windows version](https://discord.com/channels/1315000415409934346/1315041101832388608/1474043026513989653) 
+
 # Important
 We strongly recommend running Oneclick, on a completely stock and fresh windows install.
 After reinstalling Windows, make sure your drivers, applications, and games are installed before running Oneclick. This way we can guarantee nothing in your previous windows install or system conflicts with or interrupts Oneclick during the tweaking process! It's also very important to check and read the [Supported Windows Versions List](https://github.com/QuakedK/Oneclick/blob/main/Help/Supported%20Windows%20Versions.md) as running Oneclick on an unsupported version of Windows can cause issues, bugs and unexpected behavior.
